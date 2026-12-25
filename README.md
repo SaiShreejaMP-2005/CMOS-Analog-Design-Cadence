@@ -21,7 +21,7 @@ This repository showcases my practical work in CMOS analog and digital circuit d
 
 ## 🧪 Experiments
 
-### 01️⃣ CMOS NOT Gate
+### 1️⃣ CMOS NOT Gate
 
 Designed a CMOS NOT Gate using PMOS and NMOS transistors.
 
@@ -42,7 +42,7 @@ Y = A̅
 
 ---
 
-### 02️⃣ CMOS NOR Gate
+### 2️⃣ CMOS NOR Gate
 
 Designed a 2-input CMOS NOR Gate using transistor-level implementation.
 
@@ -63,7 +63,7 @@ Y = (A + B)̅
 
 ---
 
-### 03️⃣ CMOS Boolean Expression Implementation
+### 3️⃣ CMOS Boolean Expression Implementation
 
 Implemented a Boolean logic expression using CMOS transistor-level design.
 
@@ -78,7 +78,7 @@ Implemented a Boolean logic expression using CMOS transistor-level design.
 
 ---
 
-### 04️⃣ Common Source Amplifier with Current Mirror
+### 4️⃣ Common Source Amplifier with Current Mirror
 
 Designed and studied a Common Source Amplifier with a Current Mirror using CMOS transistor-level implementation.
 
@@ -93,7 +93,7 @@ Designed and studied a Common Source Amplifier with a Current Mirror using CMOS 
 
 ---
 
-### 05️⃣ Two-Stage Operational Amplifier
+### 5️⃣ Two-Stage Operational Amplifier
 
 Designed and studied a Two-Stage Operational Amplifier using CMOS technology.
 
