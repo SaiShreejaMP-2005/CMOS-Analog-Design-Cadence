@@ -1,6 +1,6 @@
 # 02. CMOS NOR Gate Design Using Cadence Virtuoso
 
-### ⚡ CMOS NOR Gate | Transistor-Level Design | Schematic | Layout
+### ⚡ CMOS NOR Gate | Transistor-Level Design | Schematic | Simulation | Layout
 
 ## 🔬 Overview
 
@@ -10,7 +10,7 @@ A NOR Gate is a universal logic gate that produces a HIGH output only when both 
 
 ## 🎯 Aim
 
-To design, simulate, and study a 2-input CMOS NOR Gate using Cadence Virtuoso and understand its transistor-level implementation and physical layout.
+To design, simulate, and study a 2-input CMOS NOR Gate using Cadence Virtuoso and understand its transistor-level implementation, test circuit, and physical layout.
 
 ## ⚙️ Circuit Description
 
@@ -19,7 +19,7 @@ The CMOS NOR Gate consists of four MOSFETs:
 - **Two PMOS transistors:** Connected in series to form the pull-up network.
 - **Two NMOS transistors:** Connected in parallel to form the pull-down network.
 
-The inputs A and B control the corresponding PMOS and NMOS transistor pairs. The output is taken from the common connection between the pull-up and pull-down networks.
+The inputs A and B control the corresponding PMOS and NMOS transistors. The output is taken from the common connection between the pull-up and pull-down networks.
 
 ## 🧮 Boolean Expression
 
@@ -67,9 +67,10 @@ Y = \overline{A+B}
 5. Connect the NMOS transistors in parallel.
 6. Add input, output, VDD, and GND connections.
 7. Check and save the schematic.
-8. Configure circuit simulation and observe the output response.
-9. Create the physical layout.
-10. Perform applicable layout verification steps.
+8. Create a separate test circuit to apply input combinations.
+9. Configure the simulation and observe the output response.
+10. Create the physical layout.
+11. Perform applicable layout verification steps.
 
 ## 📂 Repository Structure
 
@@ -77,8 +78,13 @@ Y = \overline{A+B}
 02-cmos-nor-gate/
 │
 ├── README.md
+│
 ├── schematic/
+│
+├── test-circuit/
+│
 ├── simulation/
+│
 └── layout/
 ```
 
@@ -93,7 +99,9 @@ Y = \overline{A+B}
 
 The NOR Gate is studied by applying all four possible input combinations and observing the corresponding output response.
 
-The available schematic, simulation, and layout screenshots are maintained in their respective folders.
+The test circuit is used to provide input signals to the NOR Gate during simulation.
+
+Schematic, test-circuit, simulation, and layout evidence are maintained in their respective folders.
 
 ## 📐 Layout Design
 
@@ -120,13 +128,14 @@ The physical layout of the CMOS NOR Gate is created using PMOS and NMOS transist
 - Learning PMOS and NMOS transistor configurations.
 - Understanding pull-up and pull-down networks.
 - Implementing CMOS logic at transistor level.
+- Creating test circuits for simulation.
 - Performing schematic design using Cadence Virtuoso.
 - Understanding physical layout concepts.
 - Observing logic behaviour through simulation.
 
 ## ✅ Conclusion
 
-The CMOS NOR Gate experiment provides practical understanding of transistor-level CMOS logic design using Cadence Virtuoso. It demonstrates the use of complementary PMOS and NMOS networks to implement a universal logic gate and introduces schematic design, simulation, and physical layout concepts.
+The CMOS NOR Gate experiment provides practical understanding of transistor-level CMOS logic design using Cadence Virtuoso. It demonstrates the use of complementary PMOS and NMOS networks to implement a universal logic gate and provides hands-on experience with schematic design, test-circuit development, simulation, and physical layout.
 
 ---
 
